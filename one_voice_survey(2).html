@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Voice Snohomish County – Pre-Convening Survey</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+    h1 { font-size: 24px; }
+    label { display: block; margin-top: 15px; font-weight: bold; }
+    input[type=text], input[type=email], textarea {
+      width: 100%; padding: 8px; margin-top: 5px;
+      border: 1px solid #ccc; border-radius: 4px;
+    }
+    .checkbox-group, .radio-group { margin-top: 10px; }
+    .checkbox-group label, .radio-group label {
+      font-weight: normal; display: block;
+    }
+    button {
+      margin-top: 25px; padding: 12px 20px;
+      background-color: #2c3e50; color: white;
+      border: none; border-radius: 4px;
+      cursor: pointer; font-size: 16px;
+    }
+    .note { font-size: 13px; color: #555; margin-top: 5px; }
+    .success {
+      margin-top: 20px; padding: 10px;
+      border-radius: 4px; border: 1px solid #4caf50;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+<h1>One Voice Snohomish County – Pre-Convening Interest Survey</h1>
+<p>Please complete this survey before the December 6 convening. Your responses help us seat interest groups, prepare materials, and support practical collaboration.</p>
+
+<form id="one-voice-form">
+  <label>Name</label>
+  <input type="text" name="name" required>
+
+  <label>Organization</label>
+  <input type="text" name="organization" required>
+
+  <label>Email</label>
+  <input type="email" name="email" required>
+
+  <label>Are you the designated representative for your organization?</label>
+  <div class="radio-group">
+    <label><input type="radio" name="representative" value="Yes" required> Yes</label>
+    <label><input type="radio" name="representative" value="No"> No</label>
+  </div>
+
+  <label>Select up to two primary topic areas</label>
+  <div class="checkbox-group">
+    <label><input type="checkbox" name="topics" value="Housing and tenant stability"> Housing and tenant stability</label>
+    <label><input type="checkbox" name="topics" value="Food access and essential needs"> Food access and essential needs</label>
+    <label><input type="checkbox" name="topics" value="Immigration and refugee support"> Immigration and refugee support</label>
+    <label><input type="checkbox" name="topics" value="Childcare and working families"> Childcare and working families</label>
+    <label><input type="checkbox" name="topics" value="Public safety and community well-being"> Public safety and community well-being</label>
+    <label><input type="checkbox" name="topics" value="Environmental health and climate"> Environmental health and climate</label>
+    <label><input type="checkbox" name="topics" value="Civil rights and privacy"> Civil rights and privacy</label>
+    <label><input type="checkbox" name="topics" value="Civic engagement and voting rights"> Civic engagement and voting rights</label>
+    <label><input type="checkbox" name="topics" value="Economic opportunity and workforce"> Economic opportunity and workforce</label>
+    <label><input type="checkbox" name="topics" value="Crisis response and rapid coordination"> Crisis response and rapid coordination</label>
+    <label><input type="checkbox" name="topics" value="Creating ballot initiatives"> Creating ballot initiatives</label>
+    <label>Other: <input type="text" name="topic_other"></label>
+    <p class="note">Please select no more than two topic areas.</p>
+  </div>
+
+  <label>Select the types of actions you may want to participate in</label>
+  <div class="checkbox-group">
+    <label><input type="checkbox" name="actions" value="Information or resource sharing"> Information or resource sharing</label>
+    <label><input type="checkbox" name="actions" value="Coordinated outreach"> Coordinated outreach</label>
+    <label><input type="checkbox" name="actions" value="Policy or ordinance development"> Policy or ordinance development</label>
+    <label><input type="checkbox" name="actions" value="Rapid response support"> Rapid response support</label>
+    <label><input type="checkbox" name="actions" value="Civic education and voting information"> Civic education and voting information</label>
+    <label><input type="checkbox" name="actions" value="Organizing community forums or events"> Organizing community forums or events</label>
+    <label><input type="checkbox" name="actions" value="Direct community assistance"> Direct community assistance</label>
+    <label><input type="checkbox" name="actions" value="Research and data review"> Research and data review</label>
+    <label><input type="checkbox" name="actions" value="Legal or rights-based support"> Legal or rights-based support</label>
+    <label><input type="checkbox" name="actions" value="Environmental or climate-focused action"> Environmental or climate-focused action</label>
+    <label><input type="checkbox" name="actions" value="Communications and messaging"> Communications and messaging</label>
+    <label><input type="checkbox" name="actions" value="Training and education"> Training and education</label>
+    <label><input type="checkbox" name="actions" value="Creating or supporting ballot initiatives"> Creating or supporting ballot initiatives</label>
+    <label>Other: <input type="text" name="action_other_text"></label>
+  </div>
+
+  <label>Preferred communication methods (select up to two)</label>
+  <div class="checkbox-group">
+    <label><input type="checkbox" name="communication" value="Email updates"> Email updates</label>
+    <label><input type="checkbox" name="communication" value="Text alerts"> Text alerts</label>
+    <label><input type="checkbox" name="communication" value="Online platform or workspace"> Online platform or workspace</label>
+    <label><input type="checkbox" name="communication" value="Brief regular check-ins"> Brief regular check-ins</label>
+    <label><input type="checkbox" name="communication" value="Topic-based liaison system"> Topic-based liaison system</label>
+    <label>Other: <input type="text" name="communication_other"></label>
+  </div>
+
+  <label>What would make participation easy and useful for your organization?</label>
+  <textarea name="ease_usefulness" rows="4"></textarea>
+
+  <label>Are there emerging issues your organization wants others to be aware of?</label>
+  <textarea name="emerging_issues" rows="4"></textarea>
+
+  <label>Would you like to participate in optional action sessions (1:45–2:45 p.m.)?</label>
+  <div class="radio-group">
+    <label><input type="radio" name="action_session" value="Yes"> Yes</label>
+    <label><input type="radio" name="action_session" value="No"> No</label>
+    <label><input type="radio" name="action_session" value="Maybe"> Maybe</label>
+  </div>
+
+  <label>Additional comments</label>
+  <textarea name="additional_comments" rows="4"></textarea>
+
+  <button type="submit">Submit</button>
+  <div id="success-message" class="success">
+    Thank you. Your response has been recorded.
+  </div>
+  <p class="note">
+    Note: This sample uses a placeholder submission endpoint. Replace it with your chosen service (for example, Formspree, Airtable, or your own server) before publishing.
+  </p>
+</form>
+
+<script>
+  document.getElementById('one-voice-form').addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    const form = event.target;
+    const formData = new FormData(form);
+
+    const topicValues = formData.getAll('topics');
+    if (topicValues.length > 2) {
+      alert('Please select no more than two topic areas.');
+      return;
+    }
+
+    const payload = {};
+    formData.forEach((value, key) => {
+      if (payload[key]) {
+        if (!Array.isArray(payload[key])) {
+          payload[key] = [payload[key]];
+        }
+        payload[key].push(value);
+      } else {
+        payload[key] = value;
+      }
+    });
+
+    const endpoint = 'https://example.com/one-voice-survey-endpoint';
+
+    fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+    .then(() => {
+      document.getElementById('success-message').style.display = 'block';
+      form.reset();
+    })
+    .catch(() => {
+      alert('There was a problem submitting the form. Please try again or contact the organizer.');
+    });
+  });
+</script>
+
+</body>
+</html>
